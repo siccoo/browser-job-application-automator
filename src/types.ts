@@ -24,7 +24,7 @@ export interface FormAnalysis {
 }
 
 export interface ApplicationState {
-  status: 'ready' | 'filled' | 'submitted';
+  status: "ready" | "filled" | "submitted";
   lastFilledAt?: number;
   pageUrl?: string;
 }

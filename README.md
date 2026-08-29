@@ -63,12 +63,6 @@ The project maps directly to the advertised requirements: Chrome extensions, bro
 
 The current job-fit scorer is deterministic and runs locally. It is intentionally designed as an AI-ready seam: a production version can send normalized job text to a secure backend that uses an LLM or embeddings for semantic matching and explanations. No provider secret belongs in the extension.
 
-## Suggested GitHub repository name
-
-**browser-job-application-automator**
-
-This repository intentionally uses generic product language.
-
 ## AI-ready job matching
 
 The extension includes a deterministic local job-fit scorer using signals such as JavaScript, TypeScript, React, Chrome Extensions, Playwright, browser automation, DOM, APIs, testing and AI. It is deliberately provider-neutral: a production implementation should send normalized job text to a secure backend for LLM/embedding-based semantic matching rather than shipping an API key in the extension.
