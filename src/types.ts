@@ -8,6 +8,16 @@ export interface CandidateProfile {
   portfolio: string;
 }
 
+export type FieldKind = keyof CandidateProfile | "unknown";
+
+export interface DetectedField {
+  selector: string;
+  label: string;
+  name: string;
+  kind: FieldKind;
+  score: number;
+}
+
 export interface FormFieldInfo {
   selector: string;
   label: string;
