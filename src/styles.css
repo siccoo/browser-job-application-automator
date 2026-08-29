@@ -1,0 +1,20 @@
+:root { font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: #eef6fb; background: #071015; }
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 360px; background: #071015; }
+.app { width: 380px; padding: 20px; }
+header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 16px; }
+.eyebrow { font-size: 10px; letter-spacing: .14em; color: #12a8ff; font-weight: 800; }
+h1 { margin: 3px 0 0; font-size: 24px; }
+h2 { font-size: 14px; margin: 0 0 12px; }
+.dot { width: 10px; height: 10px; border-radius: 999px; background: #12a8ff; box-shadow: 0 0 14px #12a8ff; }
+.status { padding: 12px; border: 1px solid #15313d; border-radius: 12px; background: #0b171d; margin-bottom: 18px; }
+.status strong, .status span { display: block; }
+.status strong { font-size: 12px; }
+.status span { color: #86a0ac; font-size: 11px; margin-top: 4px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.profile { display: grid; gap: 10px; }
+label { display: grid; gap: 5px; color: #a9bbc4; font-size: 11px; }
+input { width: 100%; border: 1px solid #203640; background: #0c181e; color: #f3f8fa; border-radius: 8px; padding: 9px 10px; outline: none; font-size: 12px; }
+input:focus { border-color: #12a8ff; }
+.primary { width: 100%; margin-top: 16px; border: 0; border-radius: 10px; padding: 12px; background: #12a8ff; color: #041017; font-weight: 800; cursor: pointer; }
+.primary:disabled { opacity: .6; cursor: wait; }
+.note { color: #70858f; font-size: 10px; line-height: 1.5; margin-bottom: 0; }

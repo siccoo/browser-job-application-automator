@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "FastApply Job Assistant",
+  "version": "1.0.0",
+  "description": "A demo job-application assistant that detects forms, fills profile data, and tracks application workflow state.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "action": {
+    "default_title": "FastApply Job Assistant",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
