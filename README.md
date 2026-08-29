@@ -55,7 +55,7 @@ npm test
 
 This is intentionally a focused demonstration rather than a fully automated job-submission service. It does not bypass CAPTCHAs, anti-bot controls, authentication protections, or website security mechanisms. A production implementation should respect each site's terms, privacy requirements, and user consent.
 
-## Why this is relevant to FastApply
+## Why this is relevant
 
 The project maps directly to the advertised requirements: Chrome extensions, browser automation workflows, JavaScript/TypeScript, browser APIs, DOM manipulation, authentication/form handling, browser events, React, and Playwright-based testing.
 
